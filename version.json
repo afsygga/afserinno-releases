@@ -1,7 +1,7 @@
 {
-  "version": "8.0.4",
-  "updateexe": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.4/aFserinno_8.0.4_x64-setup.exe",
-  "updateexe_arm": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.4/aFserinno_8.0.4_aarch64.dmg",
-  "portable_download": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.4/aFserinno_8.0.4_x64-setup.exe",
-  "portable_download_arm": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.4/aFserinno_8.0.4_aarch64.dmg"
+  "version": "8.0.5",
+  "updateexe": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.5/aFserinno_8.0.5_x64-setup.exe",
+  "updateexe_arm": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.5/aFserinno_8.0.5_aarch64.dmg",
+  "portable_download": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.5/aFserinno_8.0.5_x64-setup.exe",
+  "portable_download_arm": "https://github.com/afsygga/afserinno-releases/releases/download/v8.0.5/aFserinno_8.0.5_aarch64.dmg"
 }
