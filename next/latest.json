@@ -1,15 +1,15 @@
 {
-  "version": "8.1.4",
-  "notes": "aFserinno 8.1.4",
-  "pub_date": "2026-12-11T16:30:08Z",
+  "version": "8.1.5",
+  "notes": "aFserinno 8.1.5",
+  "pub_date": "2026-12-11T19:42:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdTNqRkk1Yk83QkJ0cWZYL2gwNlZHQ1JCRWZVNjE0TmJXaklDOWJCdkk4TzFwcEppdlhmTlFNSE8wYWtBWVJDTU5XaXRlWjh2OHN0bHU0ZlJrMDVhNzh4VzdqakVTY2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2NTcxCWZpbGU6YUZzZXJpbm5vXzguMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjo4LjEuNApUcUJzSGVHMU9vNUV5b3hUNHpnaFpZZTA4TlNoL1JaQ0x2dlBmbTlSYjlsUWtENUtnYTlqRDlGQVZ0RUVYZFVtbW5BNi94WHRSc013UkUzL09xYy9DUT09Cg==",
-      "url": "https://github.com/afsygga/afserinno-releases/releases/download/v8.1.4/aFserinno_8.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdTNqRkk1Yk83QkY3dzVVcEttWXZoL1JlUXR0SkM1b005Q2tOSlU1TVRRVXFYb2h1SGhvUjE1bmhKeDVDNFhZVS9oK2lwSCtnK0EwSDk1NmRjOWMzQ2tvSndCUkRVYXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE3MTI1CWZpbGU6YUZzZXJpbm5vXzguMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjo4LjEuNQpmWWlxeFNuSnI5d1lyK3U2dDBsc3AyRndmNlkxekpBdFN5Yks0RWsxTlViSkh5bzdlRVRDTU11TndqSmxJSTNnaEo3UllpeW9QNFdRdDYwUUcvYmZBdz09Cg==",
+      "url": "https://github.com/afsygga/afserinno-releases/releases/download/v8.1.5/aFserinno_8.1.5_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdTNqRkk1Yk83Qk9Lb2ZpL25ZYVJwTTFIZFFhUUZyZEtuTzFnYWllM1kvODR5N1Y4cC9XOFJZSkZRbTNVaEdWSWdwUGQ3WllieUJpM3FJNElXNzRwRGFpNmpDSmJ6R1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2NDQ4CWZpbGU6YUZzZXJpbm5vLmFwcC50YXIuZ3oJdmVyc2lvbjo4LjEuNApiVFdsbVJlcE5TN3poeFpEWHkyUWpOQ3NRa0ZRWGlSUzNDU1VENG0rU1RiWWtueEFmOXJXZ0t0QXJHbWxTR1dHMzl2Qyt2S0g0WDZHV1pGNTRseGRDUT09Cg==",
-      "url": "https://github.com/afsygga/afserinno-releases/releases/download/v8.1.4/aFserinno.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdTNqRkk1Yk83QkNjbG5yemx5YlNzOFBGVFlDTndocTBUc1Q5UjZLWXBwMkhFaVlxd0JTM1NzaUw0bHEwZElYTVRGSVdobmtuZ3VpR3d5dHJEaGpjS2ZZcm5XME0xQndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE2OTc3CWZpbGU6YUZzZXJpbm5vLmFwcC50YXIuZ3oJdmVyc2lvbjo4LjEuNQpYM0toQkwrelBNRCszOWJYamhRUW4reXVYdXppbGpiSmRMUmIyYy9odTdNNURkVjdOZUI4R0tSMmZPU3c0R3pMMVBBc2pFenl4a25wRmdURE5aZGhDUT09Cg==",
+      "url": "https://github.com/afsygga/afserinno-releases/releases/download/v8.1.5/aFserinno.app.tar.gz"
     }
   }
 }
